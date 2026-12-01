@@ -1,50 +1,9 @@
 {
-  "maj": "2026-11-30T13:06:40.415322+00:00",
+  "maj": "2026-12-01T04:05:33.275680+00:00",
   "kill_switch": false,
-  "equity": 8936.68,
-  "cash": 4421.18,
+  "equity": 8936.78,
+  "cash": 8936.78,
   "perf_jour_pct": 0.28,
-  "positions": [
-    {
-      "symbole": "AAPL",
-      "valeur": 747.46,
-      "pnl_pct": -0.21
-    },
-    {
-      "symbole": "AMD",
-      "valeur": 171.97,
-      "pnl_pct": 7.25
-    },
-    {
-      "symbole": "DIS",
-      "valeur": 725.45,
-      "pnl_pct": 0.24
-    },
-    {
-      "symbole": "MA",
-      "valeur": 749.24,
-      "pnl_pct": -0.13
-    },
-    {
-      "symbole": "META",
-      "valeur": 430.41,
-      "pnl_pct": 0.74
-    },
-    {
-      "symbole": "TSLA",
-      "valeur": 302.52,
-      "pnl_pct": 5.35
-    },
-    {
-      "symbole": "V",
-      "valeur": 721.92,
-      "pnl_pct": -0.58
-    },
-    {
-      "symbole": "XOM",
-      "valeur": 666.53,
-      "pnl_pct": 0.41
-    }
-  ],
+  "positions": [],
   "cibles": []
 }
