@@ -1,44 +1,44 @@
 {
-  "maj": "2026-12-05T01:59:55.348814+00:00",
+  "maj": "2026-12-05T10:31:19.404044+00:00",
   "kill_switch": false,
-  "equity": 8918.67,
-  "cash": 3256.64,
-  "perf_jour_pct": 0.31,
+  "equity": 8931.92,
+  "cash": 3256.53,
+  "perf_jour_pct": 0.0,
   "positions": [
     {
       "symbole": "AAPL",
-      "valeur": 1067.88,
-      "pnl_pct": -0.34
+      "valeur": 1071.01,
+      "pnl_pct": -0.04
     },
     {
       "symbole": "DIS",
-      "valeur": 817.36,
-      "pnl_pct": 0.08
+      "valeur": 816.72,
+      "pnl_pct": 0.01
     },
     {
       "symbole": "JNJ",
-      "valeur": 953.09,
-      "pnl_pct": 0.28
+      "valeur": 953.59,
+      "pnl_pct": 0.33
     },
     {
       "symbole": "MA",
-      "valeur": 1053.67,
-      "pnl_pct": 0.2
+      "valeur": 1055.33,
+      "pnl_pct": 0.36
     },
     {
       "symbole": "META",
-      "valeur": 440.83,
-      "pnl_pct": -1.67
+      "valeur": 446.4,
+      "pnl_pct": -0.43
     },
     {
       "symbole": "TSLA",
-      "valeur": 332.4,
-      "pnl_pct": -1.94
+      "valeur": 336.77,
+      "pnl_pct": -0.66
     },
     {
       "symbole": "V",
-      "valeur": 996.8,
-      "pnl_pct": 0.18
+      "valeur": 995.57,
+      "pnl_pct": 0.06
     }
   ],
   "cibles": []
