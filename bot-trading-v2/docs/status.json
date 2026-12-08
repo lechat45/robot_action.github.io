@@ -1,9 +1,9 @@
 {
-  "maj": "2026-12-07T23:40:10.737034+00:00",
+  "maj": "2026-12-08T10:15:23.009319+00:00",
   "kill_switch": false,
-  "equity": 8956.25,
-  "cash": 8956.25,
-  "perf_jour_pct": 0.27,
+  "equity": 8956.13,
+  "cash": 8956.13,
+  "perf_jour_pct": 0.0,
   "positions": [],
   "cibles": []
 }
