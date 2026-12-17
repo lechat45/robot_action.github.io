@@ -1,9 +1,21 @@
 {
-  "maj": "2026-12-17T09:24:06.950091+00:00",
+  "maj": "2026-12-17T15:58:33.157396+00:00",
   "kill_switch": false,
-  "equity": 8956.13,
-  "cash": 8956.13,
-  "perf_jour_pct": 0.0,
-  "positions": [],
-  "cibles": []
+  "equity": 8955.96,
+  "cash": 7941.65,
+  "perf_jour_pct": -0.0,
+  "positions": [
+    {
+      "symbole": "MA",
+      "valeur": 1014.31,
+      "pnl_pct": -0.02
+    }
+  ],
+  "cibles": [
+    "DIS",
+    "MA",
+    "V",
+    "AAPL",
+    "AMZN"
+  ]
 }
