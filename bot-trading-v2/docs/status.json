@@ -1,24 +1,24 @@
 {
-  "maj": "2026-12-22T21:16:40.096473+00:00",
+  "maj": "2026-12-23T01:35:53.332993+00:00",
   "kill_switch": false,
-  "equity": 9029.55,
+  "equity": 9031.94,
   "cash": 5871.82,
-  "perf_jour_pct": 0.38,
+  "perf_jour_pct": 0.41,
   "positions": [
     {
       "symbole": "DIS",
-      "valeur": 991.85,
-      "pnl_pct": 0.53
+      "valeur": 992.08,
+      "pnl_pct": 0.56
     },
     {
       "symbole": "MA",
-      "valeur": 1085.27,
-      "pnl_pct": 0.22
+      "valeur": 1085.89,
+      "pnl_pct": 0.28
     },
     {
       "symbole": "V",
-      "valeur": 1080.61,
-      "pnl_pct": -0.21
+      "valeur": 1082.16,
+      "pnl_pct": -0.07
     }
   ],
   "cibles": []
