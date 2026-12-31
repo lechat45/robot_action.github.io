@@ -1,50 +1,38 @@
 {
-  "maj": "2026-12-31T09:45:26.408827+00:00",
+  "maj": "2026-12-31T17:45:01.266490+00:00",
   "kill_switch": false,
-  "equity": 8990.9,
-  "cash": 2391.9,
-  "perf_jour_pct": -0.27,
+  "equity": 8991.18,
+  "cash": 6021.9,
+  "perf_jour_pct": -0.26,
   "positions": [
     {
-      "symbole": "AAPL",
-      "valeur": 1066.5,
-      "pnl_pct": -0.9
-    },
-    {
-      "symbole": "AMZN",
-      "valeur": 923.57,
-      "pnl_pct": -1.88
-    },
-    {
       "symbole": "AVGO",
-      "valeur": 383.34,
-      "pnl_pct": -2.19
-    },
-    {
-      "symbole": "DIS",
-      "valeur": 1069.81,
-      "pnl_pct": -1.08
+      "valeur": 380.48,
+      "pnl_pct": -0.01
     },
     {
       "symbole": "MA",
-      "valeur": 1081.15,
-      "pnl_pct": -0.65
-    },
-    {
-      "symbole": "META",
-      "valeur": 563.15,
-      "pnl_pct": -1.99
+      "valeur": 1078.69,
+      "pnl_pct": -0.03
     },
     {
       "symbole": "TSLA",
-      "valeur": 432.73,
-      "pnl_pct": -0.33
+      "valeur": 431.28,
+      "pnl_pct": 0.0
     },
     {
       "symbole": "V",
-      "valeur": 1078.75,
-      "pnl_pct": -0.86
+      "valeur": 1078.83,
+      "pnl_pct": -0.01
     }
   ],
-  "cibles": []
+  "cibles": [
+    "DIS",
+    "V",
+    "MA",
+    "AMZN",
+    "TSLA",
+    "AVGO",
+    "AAPL"
+  ]
 }
