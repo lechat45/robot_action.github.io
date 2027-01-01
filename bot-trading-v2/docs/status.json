@@ -1,9 +1,9 @@
 {
-  "maj": "2027-01-01T03:57:01.340788+00:00",
+  "maj": "2027-01-01T12:22:46.483618+00:00",
   "kill_switch": false,
-  "equity": 9018.45,
-  "cash": 3101.63,
-  "perf_jour_pct": 0.04,
+  "equity": 9018.3,
+  "cash": 3101.48,
+  "perf_jour_pct": -0.0,
   "positions": [
     {
       "symbole": "AAPL",
